@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Mahesa Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container nav">
+            <h2 class="logo">Porto<span>Mahes.</span></h2>
+            <button type="button" class="mobile-menu" aria-label="Toggle navigation">Menu</button>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="vision.html">Vision</a>
+                <a href="experience.html">Experience</a>
+                <a href="portfolio.html" class="active">Portfolio</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <section class="section">
+            <div class="container">
+                <p class="eyebrow">Doc / 04</p>
+                <div class="section-title">
+                    <h2>Portfolio Highlights</h2>
+                </div>
+
+                <div class="portfolio-grid">
+
+                    <div class="portfolio-card-item" role="button" tabindex="0" aria-expanded="false">
+                        <div class="portfolio-image">
+                            <img class="cover-img" src="source/stratplanner.jpg" alt="Work 03 cover" onerror="this.style.display='none'">
+                            <span class="fig-tag">PHOTO</span>
+                            <span class="fig">03</span>
+                        </div>
+                        <div class="portfolio-content">
+                            <h3 class="portfolio-title">Strategic Planner <span class="toggle-icon">+</span></h3>
+                            <p class="portfolio-description" style="display: none;">
+                                During my internship as a strategic planner, I identified key learnings from research, developed communication lines, and shaped points of communication aligned with the target audience.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card-item" role="button" tabindex="0" aria-expanded="false">
+                        <div class="portfolio-image">
+                            <img class="cover-img" src="source/shortfilmsampingan.png" alt="Work 04 cover" onerror="this.style.display='none'">
+                            <span class="fig-tag">VIDEO</span>
+                            <span class="fig">04</span>
+                        </div>
+                        <div class="portfolio-content">
+                            <h3 class="portfolio-title">Cameramen and Scriptwriter <span class="toggle-icon">+</span></h3>
+                            <p class="portfolio-description" style="display: none;">
+                                A short film exploring the unseen struggles behind everyday life, told through a simple yet personal perspective. A project where I explored storytelling, visual direction, and the power of subtle details.
+                                <a class="portfolio-link" href="https://youtu.be/DUWUPeAYxYg?si=V_nJKoLDyUtZRtKO" target="_blank" rel="noreferrer">View Video</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card-item" role="button" tabindex="0" aria-expanded="false">
+                        <div class="portfolio-image">
+                            <img class="cover-img" src="source/shortfilmduasisi.png" alt="Work 05 cover" onerror="this.style.display='none'">
+                            <span class="fig-tag">VIDEO</span>
+                            <span class="fig">05</span>
+                        </div>
+                        <div class="portfolio-content">
+                            <h3 class="portfolio-title">Director and Cameramen <span class="toggle-icon">+</span></h3>
+                            <p class="portfolio-description" style="display: none;">
+                                A short film that explores the contrast between perception and reality. Through visual storytelling and character perspective, the project captures how every story can have more than one side.
+                                <a class="portfolio-link" href="https://youtu.be/XfZkuvg6DDo?si=GotBfYoVOZgrTYQs" target="_blank" rel="noreferrer">View Video</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card-item" role="button" tabindex="0" aria-expanded="false">
+                        <div class="portfolio-image">
+                            <img class="cover-img" src="source/sosmed.jpg" alt="Work 02 cover" onerror="this.style.display='none'">
+                            <span class="fig-tag">PHOTO</span>
+                            <span class="fig">02</span>
+                        </div>
+                        <div class="portfolio-content">
+                            <h3 class="portfolio-title">Social Media Specialist <span class="toggle-icon">+</span></h3>
+                            <p class="portfolio-description" style="display: none;">
+                                I approach social media as a space where creativity meets strategy. I develop content by understanding the audience, finding the right angle, and turning ideas into communication that is relevant, engaging, and purposeful. I enjoy exploring how a simple idea can become content that captures attention and leaves an impression.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-card-item" role="button" tabindex="0" aria-expanded="false">
+                        <div class="portfolio-image">
+                            <img class="cover-img" src="source/fotografi.jpg" alt="Work 01 cover" onerror="this.style.display='none'">
+                            <span class="fig-tag">PHOTO</span>
+                            <span class="fig">01</span>
+                        </div>
+                        <div class="portfolio-content">
+                            <h3 class="portfolio-title">Photography <span class="toggle-icon">+</span></h3>
+                            <p class="portfolio-description" style="display: none;">
+                                I see photography as a way to capture more than just a moment; it is about telling a story through perspective, composition, and emotion. I have a strong understanding of framing, lighting, and visual composition, allowing me to create images that feel intentional, expressive, and visually engaging. For me, every shot is an opportunity to turn an ordinary moment into a meaningful visual story.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Mahesa Portfolio. All Rights Reserved.</p>
+    </footer>
+
+    <div class="portfolio-modal" id="portfolioModal" aria-hidden="true">
+        <div class="portfolio-modal-backdrop"></div>
+        <div class="portfolio-modal-content">
+            <button class="portfolio-modal-close" type="button" aria-label="Close preview">×</button>
+            <img id="portfolioModalImage" src="" alt="Portfolio preview" />
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
